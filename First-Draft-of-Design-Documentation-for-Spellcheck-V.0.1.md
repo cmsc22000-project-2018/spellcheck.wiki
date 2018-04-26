@@ -1,5 +1,5 @@
 ## **Design Documentation for Spellcheck**
-**Purpose:** Allow a user to open a file and interactively correct misspellings in the highlighted words and save the file automatically either as another file or continue to save in the same file. 
+**Purpose:** Allow a user to open a file and correct misspellings in the highlighted words and save the file automatically either as another file or continue to save in the same file. 
 
 **Operation**
 
