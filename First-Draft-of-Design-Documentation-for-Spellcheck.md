@@ -10,7 +10,7 @@
 **Class:** Word
 Data Types:
 + is_misspelled: bool
-+has_suggestion: bool
++ has_suggestion: bool
 
 Functions:
 + parse(string): Word
@@ -30,15 +30,15 @@ Functions:
 **Class:** Word_Suggestion
 Data Types:
 + correct_word: string
-+misspelled_word: string
-+min_lev_distance: int
-+max_no_suggestions: int
-+trie
++ misspelled_word: string
++ min_lev_distance: int
++ max_no_suggestions: int
++ trie
 Functions:
-+remove_punctuation(string):void
-+find_lev_distance(string, string): int
-+generate_suggestions(string, trie): *word
-+shave_word(string): string
++ remove_punctuation(string):void
++ find_lev_distance(string, string): int
++ generate_suggestions(string, trie): *word
++ shave_word(string): string
 
 **Class: **Interface
 Data Types:
@@ -46,8 +46,8 @@ Data Types:
 
 Functions:
 + highlight_word(string): void
-+save_file(file): file
-+save_as_another(file): file
++ save_file(file): file
++ save_as_another(file): file
 
 
 
@@ -65,8 +65,8 @@ Data Structures:
 + suggested_words_list: *string
 
 Functions:
-+generate_replacement(file):file
-+generate_misspelled_words(file):file
++ generate_replacement(file):file
++ generate_misspelled_words(file):file
 
 
 Specifications For Functions
@@ -98,13 +98,16 @@ https://en.wikipedia.org/wiki/Levenshtein_distance
 
 + generate_suggestions(string, trie): *word
 //Generates suggestions for word if it was previously misspelled 
-+shave_word(string): string
+
++ shave_word(string): string
 //generates different combinations of a misspelled word to find similar words
+
 + highlight_word(string): void
 //highlights the misspelled word
-+save_file(file): file
+
++ save_file(file): file
 //option to save the file automatically after a correction
-+save_as_another(file): file
++ save_as_another(file): file
 //option to save the file as another file after a correction
 
 + parse_file(file): string
@@ -119,12 +122,12 @@ https://en.wikipedia.org/wiki/Levenshtein_distance
 + alternate_spelling(string, spelling): string
 //produces possibilities for different spelling in correcting the wrong word
 
-+generate_replacement(file):file
++ generate_replacement(file):file
 //produces a file containing  all the replacements that can be done to correct the wrong words
 
-+generate_misspelled_words(file):file
++ generate_misspelled_words(file):file
 //produces a file in which all the misspelled words are contained
 
-Void change_min_lev_distance()
++ change_min_lev_distance(): void
 //changes the min_lev_distance field in the dictionary class, which determines the number of possible replacements
 
