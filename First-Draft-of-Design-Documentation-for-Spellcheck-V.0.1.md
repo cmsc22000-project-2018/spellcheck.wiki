@@ -2,7 +2,9 @@
 **Purpose:** Allow a user to open a file and interactively correct misspellings in the highlighted words and save the file automatically either as another file or continue to save in the same file. 
 
 **Operation**
+
 **1. Interactive:** Takes in a file and allows the user to interactively correct misspellings through user’s selection of possible suggestions for correction. 
+
 **2. Batch Mode:** Takes in a file and replace all misspelled word with the best corrections possible
 
 **Overview of the Program**
