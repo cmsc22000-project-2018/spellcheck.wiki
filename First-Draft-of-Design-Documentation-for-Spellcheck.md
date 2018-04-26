@@ -89,7 +89,7 @@ Specifications For Functions
 + parse_dictionary(file): dict
 //takes in a file and puts it into a trie
 
-+remove_punctuation(string):void
++ remove_punctuation(string):void
 //removes the punctiotion attached next to the word so that the word can be copared correctly for misspellings
 
 + find_lev_distance(word, word): int
