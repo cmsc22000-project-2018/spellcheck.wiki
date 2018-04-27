@@ -38,11 +38,15 @@ _placeholder information below_
 ### Interactive mode
 The user runs
 
-`./spell-check file.txt`
+```
+./spell-check file.txt
+```
 
 and receives output
 
-`and then the fox jomped over the fens
-                  ^^^^^^`
+```
+and then the fox jomped over the fens
+                  ^^^^^^
+```
 
 and then possible alternative spellings follow (jumped, jammed, dumped...).
