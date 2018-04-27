@@ -12,16 +12,19 @@ A tool which, given a text, will search for misspelled words and will suggest al
    Takes in a file and replace all misspelled word with the best corrections possible
 
 ## Method
-### Dictionary
+#### Dictionary
 
-   Given a dictionary, we must be able to determine if words are inside the dictionary, and thus our definition of whether a word is spelled correctly is if it is contained inside the dictionary. the dictionary will be stored in a trie for efficiency.
+Given a dictionary, we must be able to determine if words are inside the dictionary, and thus our definition of whether a word is spelled correctly is if it is contained inside the dictionary. the dictionary will be stored in a trie for efficiency.
 
-### Levenshtein Distance
 
-   [Levenshtein Distance](https://en.wikipedia.org/wiki/Levenshtein_distance) is a metric that computes the edit difference between two sequences. The smaller the edit distance between two words, the closer a word will be to another.
-   For example, "cat" and "hat" have a Levenshtein distance of 1, while "cat" and "apricot" have Levenshtein distance of 6.
+#### Levenshtein Distance
 
-### Calculating the minimum Levenshtein Distance
+[Levenshtein Distance](https://en.wikipedia.org/wiki/Levenshtein_distance) is a metric that computes the edit difference between two sequences. The smaller the edit distance between two words, the closer a word will be to another.
+   
+For example, "cat" and "hat" have a Levenshtein distance of 1, while "cat" and "apricot" have Levenshtein distance of 6.
+
+
+#### Calculating the minimum Levenshtein Distance
 
    By finding the word with the smallest Levenshtein Distance from another word, we can predict that that word was the most likely word the user meant to type. This will allow generating suggestions for a misspelled word by using the words in the dictionary as a list of possible words.
 
