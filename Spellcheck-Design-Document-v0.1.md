@@ -21,7 +21,8 @@ Given a dictionary, we must be able to determine if words are inside the diction
 
 [Levenshtein Distance](https://en.wikipedia.org/wiki/Levenshtein_distance) is a metric that computes the edit difference between two sequences. The smaller the edit distance between two words, the closer a word will be to another.
    
-For example, "cat" and "hat" have a Levenshtein distance of 1, while "cat" and "apricot" have Levenshtein distance of 6.
+"cat" -> "hat": Levenshtein distance = 1
+"cat" -> "apricot": Levenshtein distance = 6
 
 
 #### Calculating the minimum Levenshtein Distance
