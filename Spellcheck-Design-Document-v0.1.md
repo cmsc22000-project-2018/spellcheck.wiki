@@ -1,4 +1,4 @@
-# Design Document for Spellcheck
+
 ## Purpose 
 A tool which, given a text, will search for misspelled words and will suggest alternative spellings.
 
