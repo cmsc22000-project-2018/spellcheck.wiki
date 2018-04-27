@@ -1,0 +1,1 @@
+The home page for the Spellcheck wiki.
