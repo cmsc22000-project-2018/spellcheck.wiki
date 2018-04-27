@@ -1,72 +1,74 @@
-## **Design Documentation for Spellcheck**
-**Purpose:** Allow a user to open a file and correct misspellings in the highlighted words and save the file automatically either as another file or continue to save in the same file. 
+# Design Document for Spellcheck
+## Purpose 
+A tool which, given a text, will search for misspelled words and will suggest alternative spellings.
 
-**Operation**
+## Modes
+1. **Interactive**
 
-**1. Interactive:** Takes in a file and allows the user to interactively correct misspellings through user’s selection of possible suggestions for correction. 
+   Takes in a file and allows the user to interactively correct misspellings through user’s selection of possible suggestions for correction. 
 
-**2. Batch Mode:** Takes in a file and replace all misspelled word with the best corrections possible
+2. **Batch Mode**
+   Takes in a file and replace all misspelled word with the best corrections possible
 
-**Overview of the Program**
-
-**Class:** Word
-Data Types:
+## Program Overview
+### Class: Word
+#### Data Types:
 + is_misspelled: bool
 + has_suggestion: bool
 
-Functions:
+#### Functions:
 + parse(string): Word
 + is_prefix(word, word): Bool
 + word_contains(string, string): Bool
 + parse_file(file): *words
 
-**Class:** Dictionary
-Data Type:
+### Class: Dictionary
+#### Data Type:
 + dict: trie
 
-Functions:
- + valid_word(string, dict): bool
- + add_word(string): word
+#### Functions:
++ valid_word(string, dict): bool
++ add_word(string): word
 + parse_dictionary(file): dict
 
-**Class:** Word_Suggestion
-Data Types:
+### Class: Word_Suggestion
+#### Data Types:
 + correct_word: string
 + misspelled_word: string
 + min_lev_distance: int
 + max_no_suggestions: int
 + trie
-Functions:
+
+#### Functions:
 + remove_punctuation(string):void
 + find_lev_distance(string, string): int
 + generate_suggestions(string, trie): *word
 + shave_word(string): string
 
-**Class: **Interface
-Data Types:
+### Class: Interface
+#### Data Types:
 + full_text_search: string
 
-Functions:
+#### Functions:
 + highlight_word(string): void
 + save_file(file): file
 + save_as_another(file): file
 
-
-
-**Class:** Interactive
-Data Types:
+### Class: Interactive
+#### Data Types:
 + file: file
-Functions:
+
+#### Functions:
 + parse_file(file): string
 + ignore_word(string): void
 + replace_word(string):string
 + alternate_spelling(string, spelling): string
 
-**Class:** Batch_mode
-Data Structures: 
+### Class: Batch_mode
+#### Data Structures: 
 + suggested_words_list: *string
 
-Functions:
+#### Functions:
 + generate_replacement(file):file
 + generate_misspelled_words(file):file
 
