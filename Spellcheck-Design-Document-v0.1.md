@@ -11,7 +11,7 @@ A tool which, given a text, will search for misspelled words and will suggest al
 
    Takes in a file and replace all misspelled word with the best corrections possible
 
-## Program Overview
+## Class Breakdown
 ### Class: Word
 #### Data Types:
 + is_misspelled: bool
