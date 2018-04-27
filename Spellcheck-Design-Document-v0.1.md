@@ -23,9 +23,13 @@ A tool which, given a text, will search for misspelled words and will suggest al
    Takes an input and turns it into a word
 + is_prefix(word, word): Bool
 
-   checks whether the word can have a prefix
+   Checks whether the word can have a prefix
 + word_contains(string, string): Bool
+
+   Checks whether the word is contained in the dictionary
 + parse_file(file): *words
+
+   Walks through a file and generates a list of words
 
 ### Class: Dictionary
 #### Data Type:
@@ -33,8 +37,14 @@ A tool which, given a text, will search for misspelled words and will suggest al
 
 #### Functions:
 + valid_word(string, dict): bool
+
+   Takes in a word and returns true if the word is contained in the dictionary
 + add_word(string): word
+
+   Add the specified word into the dictionary
 + parse_dictionary(file): dict
+
+   Takes a file containing a list of words to make up a dictionary, then creates a trie containing the dictionary of those words
 
 ### Class: Word_Suggestion
 #### Data Types:
@@ -46,9 +56,17 @@ A tool which, given a text, will search for misspelled words and will suggest al
 
 #### Functions:
 + remove_punctuation(string):void
+
+   Strips a string of any punctuation
 + find_lev_distance(string, string): int
+
+   finds the levenshtein distance between the misspelled word and words from the trie
 + generate_suggestions(string, trie): *word
+
+   Generates a list of suggestions for a misspelled word 
 + shave_word(string): string
+
+   Generates different combinations of a misspelled word to find similar words
 
 ### Class: Interface
 #### Data Types:
@@ -56,8 +74,14 @@ A tool which, given a text, will search for misspelled words and will suggest al
 
 #### Functions:
 + highlight_word(string): void
+
+   Highlights or identifies the misspelled word
 + save_file(file): file
+
+   An option to save the file automatically after a correction
 + save_as_another(file): file
+
+   An option to save the corrections as a new file after a correction
 
 ### Class: Interactive
 #### Data Types:
@@ -65,9 +89,17 @@ A tool which, given a text, will search for misspelled words and will suggest al
 
 #### Functions:
 + parse_file(file): string
+
+   Takes in a file and goes through each word int the file
 + ignore_word(string): void
+
+   Allows the user to ignore a word suggestion they do not prefer
 + replace_word(string):string
+
+   Replaces the misspelled word with the correct word
 + alternate_spelling(string, spelling): string
+
+   Allows the user to specify an alternate spelling for a misspelled word
 
 ### Class: Batch_mode
 #### Data Structures: 
@@ -75,31 +107,15 @@ A tool which, given a text, will search for misspelled words and will suggest al
 
 #### Functions:
 + generate_replacement(file):file
+
+   Generates a file similar to the input file, except all misspelled words are replaced with their closest suggestions
+
 + generate_misspelled_words(file):file
+
+   Generates a file containing a list of all misspelled words from the input file and their closest replacements
 
 
 Specifications For Functions
-+ parse(string): Word
-//inputs a string from a user and turns it into a word
-
-+ is_prefix(word, word): Bool
-//checks whether the word can have a prefix
-
-+ word_contains(string, string): Bool
-//checks whether the word is contained in the dictionary
-
-
-+ valid_word(string, dict): bool 
-//takes in a word structure and returns true if it is a part of the dictionary
-
- + add_word(string): word
-//inputs the corrected word
-
-+ parse_dictionary(file): dict
-//takes in a file and puts it into a trie
-
-+ remove_punctuation(string):void
-//removes the punctiotion attached next to the word so that the word can be copared correctly for misspellings
 
 + find_lev_distance(word, word): int
 //finds the levenshtein distance between the misspelled word and words from the trie
