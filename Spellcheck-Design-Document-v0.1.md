@@ -46,7 +46,7 @@ and receives output
 
 ```
 and then the fox jomped over the fens
-                  ^^^^^^
+                 ^^^^^^
 ```
 
 and then possible alternative spellings follow (jumped, jammed, dumped...).
