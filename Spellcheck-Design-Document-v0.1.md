@@ -31,6 +31,23 @@ Given a dictionary, we must be able to determine if words are inside the diction
    By finding the word with the smallest Levenshtein Distance from another word, we can predict that that word was the most likely word the user meant to type. This will allow generating suggestions for a misspelled word by using the words in the dictionary as a list of possible words.
 
 
+## Interface
+**TODO** Flesh out interface
+
+_placeholder information below_
+### Interactive mode
+The user runs
+
+`./spell-check file.txt`
+
+and receives output
+
+`and then the fox jomped over the fens
+                  ^^^^^^`
+
+and then possible alternative spellings follow (jumped, jammed, dumped...).
+
+
 # Class Breakdown
 ### Class: Word
 #### Data Types:
