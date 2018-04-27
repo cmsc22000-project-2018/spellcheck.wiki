@@ -21,16 +21,17 @@ Given a dictionary, we must be able to determine if words are inside the diction
 
 [Levenshtein Distance](https://en.wikipedia.org/wiki/Levenshtein_distance) is a metric that computes the edit difference between two sequences. The smaller the edit distance between two words, the closer a word will be to another.
    
-"cat" -> "hat": Levenshtein distance = 1
-"cat" -> "apricot": Levenshtein distance = 6
+`cat -> hat    `: Levenshtein distance = 1
+
+`cat -> apricot`: Levenshtein distance = 6
 
 
-#### Calculating the minimum Levenshtein Distance
+#### Calculating the Minimum Levenshtein Distance
 
    By finding the word with the smallest Levenshtein Distance from another word, we can predict that that word was the most likely word the user meant to type. This will allow generating suggestions for a misspelled word by using the words in the dictionary as a list of possible words.
 
 
-## Class Breakdown
+# Class Breakdown
 ### Class: Word
 #### Data Types:
 + is_misspelled: bool
