@@ -8,6 +8,7 @@ A tool which, given a text, will search for misspelled words and will suggest al
    Takes in a file and allows the user to interactively correct misspellings through user’s selection of possible suggestions for correction. 
 
 2. **Batch Mode**
+
    Takes in a file and replace all misspelled word with the best corrections possible
 
 ## Program Overview
@@ -18,7 +19,11 @@ A tool which, given a text, will search for misspelled words and will suggest al
 
 #### Functions:
 + parse(string): Word
+
+   Takes an input and turns it into a word
 + is_prefix(word, word): Bool
+
+   checks whether the word can have a prefix
 + word_contains(string, string): Bool
 + parse_file(file): *words
 
