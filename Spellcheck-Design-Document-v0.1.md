@@ -34,8 +34,7 @@ Given a dictionary that is either pre-loaded into the Redis server or loaded fro
 ## Interface
 ### Running the Program
 
-<script src="https://asciinema.org/a/V5lAOcpZvvTI43m1U17Y0X8j8.js" id="asciicast-V5lAOcpZvvTI43m1U17Y0X8j8" async></script>
-
+<a href="https://asciinema.org/a/V5lAOcpZvvTI43m1U17Y0X8j8" target="_blank"><img src="https://asciinema.org/a/V5lAOcpZvvTI43m1U17Y0X8j8.png" /></a>
 
 On the terminal, the user can run spellcheck with the option of two command line arguments:
 ```
