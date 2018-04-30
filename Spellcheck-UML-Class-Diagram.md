@@ -4,8 +4,6 @@
 
 [Raw .xml file](https://drive.google.com/open?id=1J5uxgdubRrrkkK92Ow5m9jpxqgcBhs4u)
 
-(try the mirror link if the first one doesn't work)
-
 ## Class Breakdown
 ### Class: Word
 #### Data Types:
