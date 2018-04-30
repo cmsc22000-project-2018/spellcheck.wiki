@@ -17,14 +17,6 @@
 
    Takes an input and turns it into a word
 
-+ is_prefix(word, word): Bool
-
-   Checks whether the word can have a prefix
-
-+ word_contains(string, string): Bool
-
-   Checks whether the word is contained in the dictionary
-
 + parse_file(file): *words
 
    Walks through a file and generates a list of words
@@ -52,30 +44,29 @@
 + correct_word: string
 + misspelled_word: string
 + min_lev_distance: int
-+ max_no_suggestions: int
++ max_number_suggestions: int
 + trie
 
 #### Functions:
 + remove_punctuation(string):void
 
-   Strips a string of any punctuation
+   Strips a string of any punctuation. Do not strip the character "'"
 
 + find_lev_distance(string, string): int
 
    finds the levenshtein distance between the misspelled word and words from the trie
 
-+ generate_suggestions(string, trie): *word
++ generate_suggestions(string, int, trie): *string
 
-   Generates a list of suggestions for a misspelled word 
+   Generates a list of suggestions for a misspelled word
 
-+ shave_word(string): string
++ remove_capitalization(string): string
 
-   Generates different combinations of a misspelled word to find similar words
+   Removes capitalization from a string
 
 
 ### Class: Interface
 #### Data Types:
-+ full_text_search: string
 
 #### Functions:
 + highlight_word(string): void
@@ -112,6 +103,18 @@
 
    Allows the user to specify an alternate spelling for a misspelled word
 
++ welcome_screen(): void
+
+   Displays the welcome screen
+
++ help_screen(): void
+
+   Displays the help screen
+
++ display_suggestions(*string): void
+
+   Shows the list of suggestions (might take in a trie instead)
+
 
 ### Class: Batch_mode
 #### Data Structures: 
@@ -125,5 +128,9 @@
 + generate_misspelled_words(file):file
 
    Generates a file containing a list of all misspelled words from the input file and their closest replacements
+
++ show_changes(): void
+
+   Displays the changes made while in spellcheck
 
 
