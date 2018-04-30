@@ -31,8 +31,7 @@ Given a dictionary that is either pre-loaded into the Redis server or loaded fro
    By finding the word with the smallest Levenshtein Distance from another word, we can predict that that word was the most likely word the user meant to type. Spellcheck will generate suggestions for a misspelled word by using the words in the dictionary as a list of possible words.
 
 
-## Interface
-### Running the Program
+## Interface & Running the Program
 
 ### Interactive Mode
 
