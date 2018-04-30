@@ -110,10 +110,10 @@ Furthermore, several flags can be utilized to customize the batch mode process t
 
 If user chooses to utilize the verbose mode, spellcheck produces this list after the program finishes running. The first word on the suggestions list will be the replacement.
 ```
-WORD          LOCATION(line:char)     REPLACEMENT
-jomped        32:18                    jumped
-fens          32:34                    fence
-...           ...                      ...
+WORD          LOCATION          REPLACEMENT
+jomped        32:18             jumped
+fens          32:34             fence
+...           ...               ...
 
 Spellcheck finished successfully.
 ```
