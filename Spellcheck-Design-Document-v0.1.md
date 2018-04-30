@@ -93,6 +93,9 @@ spellcheck >
 Interactive Mode continues this process until the end of the file. At the end of the file, interactive mode moves on to the saving file page:
 
 ### Batch Mode
+
+[![asciicast](https://asciinema.org/a/u4jMTBI4lQqGjJ65Dea7vsybI.png)](https://asciinema.org/a/u4jMTBI4lQqGjJ65Dea7vsybI)
+
 The user can activate batch mode through the home interface. To access it directly, the user runs:
 ```
 $ ./spell-check -b file.txt
