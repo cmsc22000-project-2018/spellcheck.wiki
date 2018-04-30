@@ -69,9 +69,9 @@
 #### Data Types:
 
 #### Functions:
-+ highlight_word(string): void
++ identify_word(string): void
 
-   Highlights or identifies the misspelled word
+   Identifies the misspelled word
 
 + save_file(file): file
 
