@@ -92,7 +92,7 @@ q                     : quit program
 
 ### Batch Mode
 
-[![asciicast](https://asciinema.org/a/u4jMTBI4lQqGjJ65Dea7vsybI.png)](https://asciinema.org/a/u4jMTBI4lQqGjJ65Dea7vsybI)
+[![asciicast](https://asciinema.org/a/iPa44jfILASX61WEiCXP2eMb9.png)](https://asciinema.org/a/iPa44jfILASX61WEiCXP2eMb9)
 
 The user can activate batch mode through the command line directly. The user runs:
 ```
@@ -115,5 +115,5 @@ jomped        32:18             jumped
 fens          32:34             fence
 ...           ...               ...
 
-Spellcheck finished successfully.
+Successfully replaced every misspelled word and saved the modifications
 ```
