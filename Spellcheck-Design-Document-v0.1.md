@@ -105,7 +105,7 @@ Furthermore, several flags can be utilized to customize the batch mode process t
 ```
 -q                     : Quiet mode - The program does not print any statements regarding the replacement process.
 -v                     : Verbose mode - The program gives a more detailed summary of the replacement process.
--s [[~path/file.txt]]  : Saves the edited version to a new text file instead of modifying the original file.
+-s [~path/file.txt]  : Saves the edited version to a new text file instead of modifying the original file.
 ```
 
 If user chooses to utilize the verbose mode, spellcheck produces this list after the program finishes running. The first word on the suggestions list will be the replacement.
