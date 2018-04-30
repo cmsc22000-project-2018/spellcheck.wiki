@@ -85,7 +85,7 @@ Interactive Mode continues this process until the end of the file. When finished
 ```
 File editing successful!
 w                     : save file with corrections;
-s [~path/name.txt]    : save corrections into new file
+s [~path/name.txt]    : save corrections to new file
 r                     : return to program's home screen
 q                     : quit program
 ```
