@@ -35,7 +35,7 @@ Given a dictionary that is either pre-loaded into the Redis server or loaded fro
 
 ### Interactive Mode
 
-[![asciicast](https://asciinema.org/a/V5lAOcpZvvTI43m1U17Y0X8j8.png)](https://asciinema.org/a/V5lAOcpZvvTI43m1U17Y0X8j8)
+[![asciicast](https://asciinema.org/a/Byjb09NLIwhRLdgqbl75627km.png)](https://asciinema.org/a/Byjb09NLIwhRLdgqbl75627km)
 
 If spellcheck is run without a file, it directs the user to the following screen:
 ```
