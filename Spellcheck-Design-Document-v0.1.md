@@ -9,7 +9,7 @@ A tool which, given a text, will search for misspelled words and will suggest al
 
 2. **Batch Mode**
 
-   Replaces all misspelled words with the best corrections possible, or takes a text file with a list of words and produces a list of misspelled words with suggested corrections.
+   Replaces all misspelled words with the best corrections possible given a text file through the command line. The process can be given more detail through several flags following the command line prompt.
 
 ## Method
 #### Dictionary
@@ -34,55 +34,47 @@ Given a dictionary that is either pre-loaded into the Redis server or loaded fro
 ## Interface
 ### Running the Program
 
-On the terminal, the user can run spellcheck with the option of two command line arguments:
-```
-./spell-check -[mode] [file.txt]
-```
-
-If spell-check is run without a file or specified mode, then it directs a user to a page requesting this information, or help:
-```
-------- Welcome to Spellcheck! -------
-Please load a file into spellcheck to begin. Additionally, select mode and choose dictionary.
-
-h          : help
-r [file]   : read a file into spellcheck
-m [i/b]    : enter mode - interactive or batch
-d [file]   : read dictionary file into spellcheck
-q          : quit
-
-spellcheck >
-```
-
 ### Interactive Mode
 
 [![asciicast](https://asciinema.org/a/V5lAOcpZvvTI43m1U17Y0X8j8.png)](https://asciinema.org/a/V5lAOcpZvvTI43m1U17Y0X8j8)
 
-The user can activate interactive mode through the home interface. To access it directly, the user runs
+If spellcheck is run without a file, it directs the user to the following screen:
 ```
-$ ./spell-check -i file.txt
+$ ./spellcheck
+```
+```
+------- Welcome to Spellcheck! -------
+Please load a file into spellcheck to begin. Additionally, select mode and choose dictionary.
+
+h                            : help
+r [~/path/file.txt]          : read a file into spellcheck
+d [~/path/dictionary.txt]    : read dictionary file into spellcheck
+q                            : quit program
+
+spellcheck >
 ```
 
-Running interactive mode produces:
+The interactive mode produces:
 (1) An indication of the location of the error
 ```
 Line 32:
 and then the fox jomped over the fens
                  ^^^^^^
-fix? [y/n]
-press [q] to return to home interface
+Edit the specified misspelling? [y/n] 
+(You can press [r] to return to the home interface)
 spellcheck >
 ```
-If the user chooses to skip the detected error, spellcheck moves on to the next error.
+If the user chooses to skip the detected misspelling (by typing [n]), spellcheck moves onto the next error.
 
-(2) If the user chooses to edit, possible alternative spellings follow (jumped, jammed, dumped...).
+(2) If the user chooses to edit the misspelling, possible alternative spellings follow.
 ```
-Suggestions: jumped, jammed, dumped
+Suggestions: [1] jumped, [2] jammed, [3] dumped
 
-Type chosen correction:
+Type chosen correction (Type number to pick a suggestion, or type a different word):
 spellcheck >
 ```
 
-(3) If the user's suggestion is not in the dictionary due to a typo or at user's discretion, spellcheck asks:
+(3) If the user types a replacement not provided in the suggestions list, spellcheck provides a confirmation window:
 ```
 You have typed: johmaped
 
@@ -90,49 +82,39 @@ Are you sure this is the right correction? [y/n]
 spellcheck >
 ```
 
-Interactive Mode continues this process until the end of the file. At the end of the file, interactive mode moves on to the saving file page:
+Interactive Mode continues this process until the end of the file. When finished, interactive mode moves onto the saving file page:
+```
+File editing successful!
+w                     : save file with corrections;
+s [~path/name.txt]    : save corrections into new file
+r                     : return to program's home screen
+q                     : quit program
+```
 
 ### Batch Mode
 
 [![asciicast](https://asciinema.org/a/u4jMTBI4lQqGjJ65Dea7vsybI.png)](https://asciinema.org/a/u4jMTBI4lQqGjJ65Dea7vsybI)
 
-The user can activate batch mode through the home interface. To access it directly, the user runs:
+The user can activate batch mode through the command line directly. The user runs:
 ```
-$ ./spell-check -b file.txt
-```
-
-Running batch mode produces:
-```
-File successfully parsed!
-r          : replace with best possible replacements
-v          : view misspelled words with replacements
-q          : return to home interface
-
-spellcheck > 
+$ ./spellcheck [~/path/file.txt] [-flag] 
 ```
 
-(1) If user chooses to view misspelled words, spellcheck produces this list. The first word on the suggestions list will be the replacement.
+Running batch mode edits the given text file through replacing every identified misspelled word with the best possible correction. The corrections are saved to the same file by default.
+
+Furthermore, several flags can be utilized to customize the batch mode process through the command line. These are:
 ```
-WORD          LOCATION(line:char)     SUGGESTION      OTHER SUGGESTIONS
-jomped        32:8                    jumped          jammed, dumped...
-...           ...                     ...             ...
-
-Move to save? [y/n]
-spellcheck >
-```
-
-(2) If user chooses to replace the words without viewing them, batch mode moves immediately to the saving file page
-
-### Saving File
-At the file saving phase, user can either save the file with corrections or save to a new file at a different path.
-```
-File editing successful!
-s                     : save file with corrections
-a [~path/name.txt]    : save corrections into new file
-r [i/b]               : return
-q                     : return to home
-
-spellcheck >
+-q                     : Quiet mode - The program does not print any statements regarding the replacement process.
+-v                     : Verbose mode - The program gives a more detailed summary of the replacement process.
+-s [[~path/file.txt]]  : Saves the edited version to a new text file instead of modifying the original file.
 ```
 
-Spellcheck will return to the home interface page after saving the file, at which point a new file may be loaded into spellcheck.
+If user chooses to utilize the verbose mode, spellcheck produces this list after the program finishes running. The first word on the suggestions list will be the replacement.
+```
+WORD          LOCATION(line:char)     REPLACEMENT
+jomped        32:18                    jumped
+fens          32:34                    fence
+...           ...                      ...
+
+Spellcheck finished successfully.
+```
