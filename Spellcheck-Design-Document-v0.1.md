@@ -55,7 +55,7 @@ spellcheck >
 
 ### Interactive Mode
 
-<a href="https://asciinema.org/a/V5lAOcpZvvTI43m1U17Y0X8j8" target="_blank"><img src="https://asciinema.org/a/V5lAOcpZvvTI43m1U17Y0X8j8.png" /></a>
+[![asciicast](https://asciinema.org/a/V5lAOcpZvvTI43m1U17Y0X8j8.png)](https://asciinema.org/a/V5lAOcpZvvTI43m1U17Y0X8j8)
 
 The user can activate interactive mode through the home interface. To access it directly, the user runs
 ```
