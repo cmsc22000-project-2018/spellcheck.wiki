@@ -6,3 +6,7 @@ The home page for the Spellcheck wiki.
 
 ### Class Diagrams
 [Class Diagram](https://github.com/cmsc22000-project-2018/spellcheck/wiki/Spellcheck-UML-Class-Diagram)
+
+# Modules
+### Dictionary
+[Dictionary Documentation](https://github.com/cmsc22000-project-2018/spellcheck/wiki/Dictionary-Documentation)
