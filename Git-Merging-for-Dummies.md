@@ -3,7 +3,7 @@ There are a few step to merge git branches. This is a quick start guide so you d
 ## Quick Start Guide
 
 #### Steps
-1. Run `git fetch --all` to get the most up to date copy of all branches.
+1. Run `git pull --all` to get the most up to date copy of all branches.
 
 2. Run `git checkout parent_branch` to switch to `parent_branch`.
 
