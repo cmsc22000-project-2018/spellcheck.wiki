@@ -24,15 +24,15 @@
 + dict: trie
 
 #### Functions:
-+ valid_word(string, dict): bool
++ in_dict(string, dict): int
 
    Takes in a word and returns true if the word is contained in the dictionary
 
-+ add_word(string): word
++ add_to_dict(string, dict): int
 
    Add the specified word into the dictionary
 
-+ parse_dictionary(file): dict
++ read_to_dict(file, dict): int
 
    Takes a file containing a list of words to make up a dictionary, then creates a trie containing the dictionary of those words
 
