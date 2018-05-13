@@ -9,6 +9,8 @@ There are a few step to merge git branches. This is a quick start guide so you d
 
 3. Run `git merge origin/child_branch` to pull `child_branch` into `parent_branch`.
 
+4. Run `git push` to update `parent_branch` on github.
+
 #### Key
 - `parent_branch`: the branch that you want to merge into. This will contain both branches at the end.
 - `child_branch`: the branch that you want to put into `parent_branch`. This branch will disappear into `parent_branch`.
