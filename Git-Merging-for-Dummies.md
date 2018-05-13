@@ -13,7 +13,7 @@ There are a few step to merge git branches. This is a quick start guide so you d
 
 #### Key
 - `parent_branch`: the branch that you want to merge into. This will contain both branches at the end.
-- `child_branch`: the branch that you want to put into `parent_branch`. This branch will disappear into `parent_branch`.
+- `child_branch`: the branch that you want to put into `parent_branch`. This branch will stay unchanged.
 
 ## Notes
 
