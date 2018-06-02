@@ -1,7 +1,9 @@
 # Using Redis Server
 
 ## Setup- Repository Updating
-In the tries update, we'll be adding the API repo as a submodule to our repo. This means you'll need to run `git submodule init` and `git submodule update --recursive` from the root directory to actually pull the submodule's content. Addtionally, you'll have to go to `api`, `api/lib/redis-tries`, `api/lib/hiredis`, `api/lib/redis-tries/hiredis`, and `api/lib/redis-tries/redisModulesSDK` and run `git pull origin master` to update those.
+In the tries update, we'll be adding the API repo as a submodule to our repo. This means you'll need to run `git submodule update --init --recursive` from the root directory to actually pull the submodule's content. 
+
+Addtionally, if you still have errors, you may have to go to `api`, `api/lib/redis-tries`, `api/lib/hiredis`, `api/lib/redis-tries/hiredis`, and `api/lib/redis-tries/redisModulesSDK` and run `git pull origin master` to update those.
 
 ## Setup- Redis and Hiredis Installation
 For the API setup, please refer to https://github.com/cmsc22000-project-2018/api to do their setup items- specifically the "Installing Redis" and "Installing Hiredis" parts.
