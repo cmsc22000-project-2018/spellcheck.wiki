@@ -1,4 +1,4 @@
-The home page for the Spellcheck wiki.
+This is the directory for the Spellcheck wiki.
 
 # Design
 ### Design Documents
@@ -18,3 +18,6 @@ The home page for the Spellcheck wiki.
 # Miscellaneous
 ### Git Branch Merging Quick Start Guide
 [Git Merging for Dummies](https://github.com/cmsc22000-project-2018/spellcheck/wiki/Git-Merging-for-Dummies)
+
+### ShellTestRunner Guide
+[ShellTestRunner] (https://github.com/cmsc22000-project-2018/spellcheck/wiki/Shelltestrunner-Guide)
