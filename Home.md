@@ -1,4 +1,4 @@
-This is the directory for the Spellcheck wiki.
+Welcome to Spellcheck! This is the directory for the Spellcheck wiki.
 
 # Design
 ### Design Documents
