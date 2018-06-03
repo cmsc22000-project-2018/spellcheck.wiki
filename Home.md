@@ -20,4 +20,4 @@ Welcome to Spellcheck! This is the directory for the Spellcheck wiki.
 [Git Merging for Dummies](https://github.com/cmsc22000-project-2018/spellcheck/wiki/Git-Merging-for-Dummies)
 
 ### ShellTestRunner Guide
-[ShellTestRunner] (https://github.com/cmsc22000-project-2018/spellcheck/wiki/Shelltestrunner-Guide)
+[ShellTestRunner](https://github.com/cmsc22000-project-2018/spellcheck/wiki/Shelltestrunner-Guide)
