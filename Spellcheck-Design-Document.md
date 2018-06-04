@@ -45,9 +45,10 @@ $ ./spellcheck
 ------- Welcome to Spellcheck! -------
 Please load a file into spellcheck to begin. Additionally, select mode and choose dictionary.
 
+f [/path/file.txt]           : open file
+d [/path/dictionary.txt]     : input custom dictionary file
+m [number]                   : switch output mode - quiet (1) verbose (2) or interactive (3) 
 h                            : help
-r [~/path/file.txt]          : read a file into spellcheck
-d [~/path/dictionary.txt]    : read dictionary file into spellcheck
 q                            : quit program
 
 spellcheck >
@@ -84,10 +85,12 @@ spellcheck >
 Interactive Mode continues this process until the end of the file. When finished, interactive mode moves onto the saving file page:
 ```
 File editing successful!
-w                     : save file with corrections;
-s [~path/name.txt]    : save corrections to new file
-r                     : return to program's home screen
-q                     : quit program
+File editing successful!
+
+s               : save to existing file
+c               : save to custom file
+r               : return to home screen
+q               : quit program
 ```
 
 ### Batch Mode
