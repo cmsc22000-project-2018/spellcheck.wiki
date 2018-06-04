@@ -3,7 +3,7 @@
 ## Setup- Repository Updating
 In the tries update, we'll be adding the API repo as a submodule to our repo. This means you'll need to run `git submodule update --init --recursive` from the root directory to actually pull the submodule's content. 
 
-**NOTE:** For _updating_ an out of date submodule in your repo, run `git submodule update --remote --merge --recursive`, commit the folder (like `git commit api/`) and push.
+**NOTE:** For _updating_ an out of date submodule in your repo, run `git submodule update --remote --merge --recursive`, commit the folder (like `git commit api/`), and push.
 
 Addtionally, if you still have errors, you may have to go to `api`, `api/lib/redis-tries`, `api/lib/hiredis`, `api/lib/redis-tries/hiredis`, and `api/lib/redis-tries/redisModulesSDK` and run `git pull origin master` to update those.
 
