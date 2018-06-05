@@ -33,90 +33,102 @@ Given a dictionary that is either pre-loaded into the Redis server or loaded fro
 
 ## Interface & Running the Program
 
-### Interactive Mode
-
-[![asciicast](https://asciinema.org/a/Byjb09NLIwhRLdgqbl75627km.png)](https://asciinema.org/a/Byjb09NLIwhRLdgqbl75627km)
-
+### 1.Interactive Mode Description
 If spellcheck is run without a file, it directs the user to the following screen:
-```
-$ ./spellcheck
-```
-```
-------- Welcome to Spellcheck! -------
-Please load a file into spellcheck to begin. Additionally, select mode and choose dictionary.
 
-f [/path/file.txt]           : open file
-d [/path/dictionary.txt]     : input custom dictionary file
-m [number]                   : switch output mode - quiet (1) verbose (2) or interactive (3) 
-h                            : help
-q                            : quit program
+```
+Please load a file to begin. Additionally, select an output mode and/or choose dictionary before running the program.
+
+[f] [/path/file.txt]       : Input text file
+[d] [/path/dictionary.txt] : Input custom dictionary file
+[m] [number]               : Mode [1 - Quiet, 2 - Verbose, 3 - Interactive]
+[c]                        : Enable/Disable color
+[h]                        : Help
+[q]                        : Quit program
 
 spellcheck >
 ```
 
-The interactive mode produces:
+For each detected error, the interactive mode produces:
 (1) An indication of the location of the error
 ```
-Line 32:
-and then the fox jomped over the fens
-                 ^^^^^^
-Edit the specified misspelling? [y/n] 
-(You can press [r] to return to the home interface)
-spellcheck >
+Line: 1:
+I have a splling checker
+            ^^^^^^^
 ```
-If the user chooses to skip the detected misspelling (by typing [n]), spellcheck moves onto the next error.
+(2) Generated suggestions, and options to delete the word, input an alternative word, or skip for users
 
-(2) If the user chooses to edit the misspelling, possible alternative spellings follow.
 ```
-Suggestions: [1] jumped, [2] jammed, [3] dumped
+Possible replacements for word splling are:
 
-Type chosen correction (Type number to pick a suggestion, or type a different word):
-spellcheck >
-```
-
-(3) If the user types a replacement not provided in the suggestions list, spellcheck provides a confirmation window:
-```
-You have typed: johmaped
-
-Are you sure this is the right correction? [y/n]
-spellcheck >
+[1] : selling
+[2] : spelling
+[3] : billing
+[4] : calling
+[d] : Delete
+[i] : Input
+[s] : Skip
 ```
 
 Interactive Mode continues this process until the end of the file. When finished, interactive mode moves onto the saving file page:
+
 ```
-File editing successful!
-File editing successful!
+Spellcheck complete.
 
-s               : save to existing file
-c               : save to custom file
-r               : return to home screen
-q               : quit program
-```
-
-### Batch Mode
-
-[![asciicast](https://asciinema.org/a/iPa44jfILASX61WEiCXP2eMb9.png)](https://asciinema.org/a/iPa44jfILASX61WEiCXP2eMb9)
-
-The user can activate batch mode through the command line directly. The user runs:
-```
-$ ./spellcheck [~/path/file.txt] [-flag] 
+[p] : Print all modifications
+[s] : Save to existing file
+[c] : Save to custom file
+[r] : Re-edit file
+[q] : Quit program
 ```
 
-Running batch mode edits the given text file through replacing every identified misspelled word with the best possible correction. The corrections are saved to the same file by default.
+The user can then view changes, then either save corrections to the original file, or save to a file of choice.
 
-Furthermore, several flags can be utilized to customize the batch mode process through the command line. These are:
+
+### 2. Quiet Mode Description
+The user can activate quiet mode through the command line directly. The user runs:
+
 ```
--q                     : Quiet mode - The program does not print any statements regarding the replacement process.
--v                     : Verbose mode - The program gives a more detailed summary of the replacement process.
+$ ./spellcheck [~/path/file.txt] -q [options] 
+```
+
+Alternatively, the user can also activate quiet mode through the main directory. To do this, simply input:
+```
+$ ./spellcheck
+```
+
+Note that the default mode is interactive, and that a file input will direct the user immediately to interactive mode.
+
+Running  quiet mode edits the given text file by replacing every identified misspelled word with the closest possible correction. The corrections are saved to the same file by default.
+
+Additionally, several flags can be utilized to customize the quiet mode process through the command line. These are:
+
+```
+-q                   : Quiet mode - The program does not print any statements regarding the replacement process.
 -s [~path/file.txt]  : Saves the edited version to a new text file instead of modifying the original file.
 ```
 
-If user chooses to utilize the verbose mode, spellcheck produces this list after the program finishes running. The first word on the suggestions list will be the replacement.
-```
-WORD          LOCATION          REPLACEMENT
-jomped        32:18             jumped
-fens          32:34             fence
-...           ...               ...
+### 3. Verbose Mode Description
+The user can activate batch mode through the command line directly. The user runs:
 
+```
+$ ./spellcheck [~/path/file.txt] - [options] 
+```
+
+If user chooses to utilize the verbose mode, spellcheck produces a list of detected errors, and up to 4 corresponding suggested corrections.
+
+```
+LINE:CHAR		WORD			SUGGESTIONS
+1:9				spellig			spelling, selling, spell
+1:17			chequer			cheque, cheaper, checker, chester
+2:3				cme				came, ce, cm, cms
+3:11			markes			makes, marked, marker, markers
+3:25			revie			review, device, devil, eve
+4:0				Misstakes		Mistakes, Mistake
+5:19			typpe			type, tape, types
+6:19			asy				amy, any, as, ash
+7:0				Wether			Weather, Whether, Better, Bother
+8:12			straigh			straight, strain, strange
+8:20			waay			away, way
 Successfully replaced every misspelled word and saved the modifications
 ```
