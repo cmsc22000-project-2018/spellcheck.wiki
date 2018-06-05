@@ -119,15 +119,15 @@ If user chooses to utilize the verbose mode, spellcheck produces a list of detec
 
 ```
 LINE:CHAR		WORD			SUGGESTIONS
-1:9				spellig			spelling, selling, spell
+1:9			spellig			spelling, selling, spell
 1:17			chequer			cheque, cheaper, checker, chester
-2:3				cme				came, ce, cm, cms
+2:3			cme			came, ce, cm, cms
 3:11			markes			makes, marked, marker, markers
 3:25			revie			review, device, devil, eve
-4:0				Misstakes		Mistakes, Mistake
+4:0			Misstakes		Mistakes, Mistake
 5:19			typpe			type, tape, types
-6:19			asy				amy, any, as, ash
-7:0				Wether			Weather, Whether, Better, Bother
+6:19			asy			amy, any, as, ash
+7:0			Wether			Weather, Whether, Better, Bother
 8:12			straigh			straight, strain, strange
 8:20			waay			away, way
 Successfully replaced every misspelled word and saved the modifications
